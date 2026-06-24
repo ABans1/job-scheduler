@@ -1,0 +1,9 @@
+{
+  "job_id": "file-writer",
+  "description": "Writes a marker file to prove execution happened.",
+  "schedule": "* * * * *",
+  "task": {
+    "type": "execute_command",
+    "command": "echo 'executed' > /tmp/job-scheduler-e2e-marker.txt"
+  }
+}

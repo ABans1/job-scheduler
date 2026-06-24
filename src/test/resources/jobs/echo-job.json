@@ -1,0 +1,9 @@
+{
+  "job_id": "echo-job",
+  "description": "Simple echo command for E2E testing.",
+  "schedule": "* * * * *",
+  "task": {
+    "type": "execute_command",
+    "command": "echo 'e2e-test-output'"
+  }
+}

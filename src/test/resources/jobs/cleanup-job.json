@@ -1,0 +1,9 @@
+{
+  "job_id": "cleanup",
+  "description": "Cleanup temp files for E2E testing.",
+  "schedule": "30 2 * * *",
+  "task": {
+    "type": "execute_command",
+    "command": "echo 'cleanup done'"
+  }
+}

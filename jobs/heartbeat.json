@@ -1,0 +1,9 @@
+{
+  "job_id": "heartbeat",
+  "description": "Simple heartbeat that runs every minute for testing.",
+  "schedule": "* * * * *",
+  "task": {
+    "type": "execute_command",
+    "command": "echo 'heartbeat alive'"
+  }
+}

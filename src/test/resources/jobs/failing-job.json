@@ -1,0 +1,9 @@
+{
+  "job_id": "failing-job",
+  "description": "A job that always fails for E2E testing.",
+  "schedule": "* * * * *",
+  "task": {
+    "type": "execute_command",
+    "command": "exit 1"
+  }
+}

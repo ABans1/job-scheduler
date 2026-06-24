@@ -1,0 +1,92 @@
+2026-04-29 18:26:25.989 [main] INFO  org.example.Main - === Job Scheduler starting ===
+2026-04-29 18:26:25.989 [main] INFO  org.example.Main - Jobs directory: /Users/anmol.bansal/my-repos/JobScheduler/jobs
+2026-04-29 18:26:26.046 [main] INFO  org.example.loader.JobLoader - Loaded job 'heartbeat' from heartbeat.json
+2026-04-29 18:26:26.047 [main] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:26:26.047 [main] INFO  org.example.loader.JobLoader - Loaded 2 job(s) from /Users/anmol.bansal/my-repos/JobScheduler/jobs
+2026-04-29 18:26:26.047 [main] INFO  org.example.registry.JobRegistry - Registered job 'heartbeat'
+2026-04-29 18:26:26.047 [main] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:26:26.047 [main] INFO  org.example.Main - Registry initialized with 2 job(s)
+2026-04-29 18:26:26.048 [main] INFO  org.example.scheduler.JobScheduler - Scheduler starting — first tick in 33951ms, then every 60s
+2026-04-29 18:26:26.049 [main] INFO  org.example.Main - === Job Scheduler is running. Press Ctrl+C to stop. ===
+2026-04-29 18:26:26.050 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Watching directory for changes: /Users/anmol.bansal/my-repos/JobScheduler/jobs
+2026-04-29 18:27:00.006 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'heartbeat'
+2026-04-29 18:27:00.006 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'date-job'
+2026-04-29 18:27:00.042 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  heartbeat alive
+2026-04-29 18:27:00.043 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'heartbeat' completed successfully in 35ms | exit=0
+2026-04-29 18:27:00.046 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  anmol.bansal
+2026-04-29 18:27:00.046 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'date-job' completed successfully in 39ms | exit=0
+2026-04-29 18:27:38.259 [job-dir-watcher] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:27:38.260 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Removed job 'date-job' (file: date-job.json)
+2026-04-29 18:27:38.260 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:27:38.260 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Job 'date-job' added/updated from file 'date-job.json'
+2026-04-29 18:28:00.005 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'heartbeat'
+2026-04-29 18:28:00.006 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'date-job'
+2026-04-29 18:28:00.038 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  heartbeat alive
+2026-04-29 18:28:00.039 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'heartbeat' completed successfully in 32ms | exit=0
+2026-04-29 18:28:00.049 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  Wed Apr 29 18:28:00 IST 2026
+2026-04-29 18:28:00.049 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'date-job' completed successfully in 42ms | exit=0
+2026-04-29 18:29:00.002 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'date-job'
+2026-04-29 18:29:00.002 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'heartbeat'
+2026-04-29 18:29:00.032 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  heartbeat alive
+2026-04-29 18:29:00.033 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'heartbeat' completed successfully in 30ms | exit=0
+2026-04-29 18:29:00.042 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  Wed Apr 29 18:29:00 IST 2026
+2026-04-29 18:29:00.042 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'date-job' completed successfully in 39ms | exit=0
+2026-04-29 18:29:20.256 [job-dir-watcher] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:29:20.256 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Removed job 'date-job' (file: date-job.json)
+2026-04-29 18:29:20.256 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:29:20.256 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Job 'date-job' added/updated from file 'date-job.json'
+2026-04-29 18:30:00.005 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'heartbeat'
+2026-04-29 18:30:00.005 [scheduler-tick] ERROR org.example.scheduler.JobScheduler - Invalid cron for job 'date-job': Cron expression must have exactly 5 fields, got 1: 2026-04-29T01:00:00Z
+2026-04-29 18:30:00.037 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  heartbeat alive
+2026-04-29 18:30:00.037 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'heartbeat' completed successfully in 32ms | exit=0
+2026-04-29 18:31:00.002 [scheduler-tick] ERROR org.example.scheduler.JobScheduler - Invalid cron for job 'date-job': Cron expression must have exactly 5 fields, got 1: 2026-04-29T01:00:00Z
+2026-04-29 18:31:00.002 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'heartbeat'
+2026-04-29 18:31:00.034 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  heartbeat alive
+2026-04-29 18:31:00.034 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'heartbeat' completed successfully in 31ms | exit=0
+2026-04-29 18:31:30.257 [job-dir-watcher] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:31:30.258 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Removed job 'date-job' (file: date-job.json)
+2026-04-29 18:31:30.258 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:31:30.258 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Job 'date-job' added/updated from file 'date-job.json'
+2026-04-29 18:31:44.257 [job-dir-watcher] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:31:44.258 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Removed job 'date-job' (file: date-job.json)
+2026-04-29 18:31:44.258 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:31:44.258 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Job 'date-job' added/updated from file 'date-job.json'
+2026-04-29 18:31:52.256 [job-dir-watcher] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:31:52.257 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Removed job 'date-job' (file: date-job.json)
+2026-04-29 18:31:52.257 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:31:52.258 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Job 'date-job' added/updated from file 'date-job.json'
+2026-04-29 18:31:58.260 [job-dir-watcher] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:31:58.260 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Removed job 'date-job' (file: date-job.json)
+2026-04-29 18:31:58.260 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:31:58.260 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Job 'date-job' added/updated from file 'date-job.json'
+2026-04-29 18:32:00.004 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'heartbeat'
+2026-04-29 18:32:00.004 [scheduler-tick] ERROR org.example.scheduler.JobScheduler - Invalid cron for job 'date-job': Cron expression must have exactly 5 fields, got 1: 2026-04-29T18:31:00Z
+2026-04-29 18:32:00.041 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  heartbeat alive
+2026-04-29 18:32:00.041 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'heartbeat' completed successfully in 36ms | exit=0
+2026-04-29 18:32:00.256 [job-dir-watcher] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:32:00.256 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Removed job 'date-job' (file: date-job.json)
+2026-04-29 18:32:00.256 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:32:00.256 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Job 'date-job' added/updated from file 'date-job.json'
+2026-04-29 18:32:42.261 [job-dir-watcher] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:32:42.262 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Removed job 'date-job' (file: date-job.json)
+2026-04-29 18:32:42.262 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:32:42.262 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Job 'date-job' added/updated from file 'date-job.json'
+2026-04-29 18:32:52.260 [job-dir-watcher] INFO  org.example.loader.JobLoader - Loaded job 'date-job' from date-job.json
+2026-04-29 18:32:52.261 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Removed job 'date-job' (file: date-job.json)
+2026-04-29 18:32:52.261 [job-dir-watcher] INFO  org.example.registry.JobRegistry - Registered job 'date-job'
+2026-04-29 18:32:52.261 [job-dir-watcher] INFO  o.e.watcher.JobDirectoryWatcher - Job 'date-job' added/updated from file 'date-job.json'
+2026-04-29 18:33:00.005 [scheduler-tick] ERROR org.example.scheduler.JobScheduler - Invalid cron for job 'date-job': Cron expression must have exactly 5 fields, got 1: 2026-04-29T18:34:00Z
+2026-04-29 18:33:00.006 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'heartbeat'
+2026-04-29 18:33:00.044 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  heartbeat alive
+2026-04-29 18:33:00.044 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'heartbeat' completed successfully in 37ms | exit=0
+2026-04-29 18:34:00.002 [scheduler-tick] ERROR org.example.scheduler.JobScheduler - Invalid cron for job 'date-job': Cron expression must have exactly 5 fields, got 1: 2026-04-29T18:34:00Z
+2026-04-29 18:34:00.002 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'heartbeat'
+2026-04-29 18:34:00.041 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  heartbeat alive
+2026-04-29 18:34:00.041 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'heartbeat' completed successfully in 38ms | exit=0
+2026-04-29 18:35:00.003 [job-worker] INFO  org.example.scheduler.JobScheduler - Executing job 'heartbeat'
+2026-04-29 18:35:00.003 [scheduler-tick] ERROR org.example.scheduler.JobScheduler - Invalid cron for job 'date-job': Cron expression must have exactly 5 fields, got 1: 2026-04-29T18:34:00Z
+2026-04-29 18:35:00.038 [job-worker] INFO  org.example.scheduler.JobScheduler - Result:  heartbeat alive
+2026-04-29 18:35:00.038 [job-worker] INFO  org.example.scheduler.JobScheduler - Job 'heartbeat' completed successfully in 34ms | exit=0
+2026-04-29 18:35:52.795 [shutdown-hook] INFO  org.example.Main - Shutdown signal received...
+2026-04-29 18:35:52.795 [shutdown-hook] INFO  org.example.scheduler.JobScheduler - Scheduler shutting down...
+2026-04-29 18:35:52.795 [shutdown-hook] INFO  org.example.scheduler.JobScheduler - Scheduler stopped.

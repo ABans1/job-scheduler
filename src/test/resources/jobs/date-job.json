@@ -1,0 +1,9 @@
+{
+  "job_id": "date-job",
+  "description": "Prints the current date for E2E testing.",
+  "schedule": "0 12 * * *",
+  "task": {
+    "type": "execute_command",
+    "command": "date '+%Y-%m-%d'"
+  }
+}
